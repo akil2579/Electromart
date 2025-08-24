@@ -1,0 +1,15 @@
+{
+  "name": "electrical-marketplace",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce marketplace for electrical components",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2",
+    "multer": "^2.0.2"
+  }
+}
